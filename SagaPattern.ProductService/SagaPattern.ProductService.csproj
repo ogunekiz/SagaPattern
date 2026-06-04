@@ -12,6 +12,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\SagaPattern.ServiceDefaults\SagaPattern.ServiceDefaults.csproj" />
+    <ProjectReference Include="..\SagaPattern.Shared\SagaPattern.Shared.csproj" />
   </ItemGroup>
 
 </Project>
